@@ -1,0 +1,10 @@
+{
+    "emeraldwalk.runonsave": {
+        "commands": [
+            {
+                "match": ".*",
+                "cmd": "git add index.html settings.json images && git commit -m 'Auto-update on save' && git push origin main"
+            }
+        ]
+    }
+}
